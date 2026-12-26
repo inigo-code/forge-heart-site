@@ -1,0 +1,1084 @@
+{
+ "start": "2026-12-26T18:56:51.420Z",
+ "round": 1,
+ "idle": 0,
+ "errors": 0,
+ "status": "fail",
+ "history": [
+  {
+   "at": "2026-12-26T19:40:32.345Z",
+   "mode": "manual",
+   "status": "fail",
+   "fails": 27,
+   "round": 1,
+   "reused": false,
+   "stopHookActive": false
+  }
+ ],
+ "max": 3,
+ "marker": {
+  "page": "index.html",
+  "dir": "C:\\Users\\Inigo\\Desktop\\Projects\\Heart Apps\\Sites\\Forge Heart",
+  "kind": "software",
+  "start": "2026-12-26T18:56:51.420Z",
+  "by": "start.mjs",
+  "url": null,
+  "category": "Forge Neo companion app",
+  "primary": "Download Forge Heart"
+ },
+ "manual": true,
+ "roundKey": "2dc6f2cf6e174316:da39a3ee",
+ "roundFree": false,
+ "idleFree": false,
+ "blockKey": null,
+ "fp": "2dc6f2cf6e174316",
+ "page": "index.html",
+ "found": {
+  "fails": [
+   {
+    "check": "empty-area",
+    "where": "footer.foot.closing \"Forge Heart\"",
+    "msg": "61% of the section is empty: 432px of empty rows between its content, 11% beside content that covers under half the container, in its 864px of rows (WARN over 35%, FAIL over 50%)",
+    "fix": "fill the section: a picture or a second column beside the words, or more of its own content; the section stays one or two screens tall (T-height)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "empty-area"
+    ],
+    "wheres": [
+     "footer.foot.closing \"Forge Heart\""
+    ]
+   },
+   {
+    "check": "focus-visible",
+    "where": "div.source-layout > div.source-card:nth-of-type(3) > p.actions > a.button:nth-of-type(1) \"View the source\"",
+    "msg": "Tab stop 10, a \"View the source\": the focus lands on something you cannot see",
+    "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "focus-visible"
+    ],
+    "wheres": [
+     "div.source-layout > div.source-card:nth-of-type(3) > p.actions > a.button:nth-of-type(1) \"View the source\""
+    ]
+   },
+   {
+    "check": "focus-visible",
+    "where": "div.source-layout > div.source-card:nth-of-type(3) > p.actions > a.link:nth-of-type(2) \"Read the MIT license\"",
+    "msg": "Tab stop 11, a \"Read the MIT license\": the focus lands on something you cannot see",
+    "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "focus-visible"
+    ],
+    "wheres": [
+     "div.source-layout > div.source-card:nth-of-type(3) > p.actions > a.link:nth-of-type(2) \"Read the MIT license\""
+    ]
+   },
+   {
+    "check": "focus-visible",
+    "where": "div.download-layout:nth-of-type(2) > div.download-options > div.download-grid > a.download-card:nth-of-type(1) \"Windows installer Windows 11 · Forge Hea\"",
+    "msg": "Tab stop 12, a \"Windows installer Windows 11 · Forge Heart 1.3.2 D\": the focus lands on something you cannot see",
+    "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "focus-visible"
+    ],
+    "wheres": [
+     "div.download-layout:nth-of-type(2) > div.download-options > div.download-grid > a.download-card:nth-of-type(1) \"Windows installer Windows 11 · Forge Hea\""
+    ]
+   },
+   {
+    "check": "focus-visible",
+    "where": "div.download-layout:nth-of-type(2) > div.download-options > div.download-grid > a.download-card:nth-of-type(2) \"Android APK Android 7 or newer · ARM64 a\"",
+    "msg": "Tab stop 13, a \"Android APK Android 7 or newer · ARM64 and ARMv7 D\": the focus lands on something you cannot see",
+    "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "focus-visible"
+    ],
+    "wheres": [
+     "div.download-layout:nth-of-type(2) > div.download-options > div.download-grid > a.download-card:nth-of-type(2) \"Android APK Android 7 or newer · ARM64 a\""
+    ]
+   },
+   {
+    "check": "moment-none",
+    "where": "(the page)",
+    "msg": "a software page (--type) deals no moment: every kind carries one, two on a long page (moments.md)",
+    "fix": "deal one (moments.mjs pick --page software) and mount it in its own section",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "moment-none"
+    ],
+    "wheres": [
+     "(the page)"
+    ]
+   },
+   {
+    "check": "section-height",
+    "where": "footer.foot.closing \"Forge Heart Forge HeartDownload Forge He\"",
+    "msg": "the section's content does not fit it: its lowest content ends 888px below its top, past 828px (the section less 72px of bottom padding) (SR-2)",
+    "fix": "fit the content above the section's bottom padding (--padb), or make it two screens (.g2) in two groups",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-height"
+    ],
+    "wheres": [
+     "footer.foot.closing \"Forge Heart Forge HeartDownload Forge He\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "footer.foot.closing \"Forge Heart Forge HeartDownload Forge He\"",
+    "msg": "the content of section 8 runs 0px from the left and 0px from the right: the page's container starts at 80px; the margin is 64-120px at 1440px (one container, equal margins, 2px either way) (SR-6)",
+    "fix": "use one container on every section and the nav (.wrap): one margin left and right, 64-120px on a desktop, 16-24px on a phone",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "footer.foot.closing \"Forge Heart Forge HeartDownload Forge He\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "header.bar.wrap \"Skip to content Forge Heart Controls Con\"",
+    "msg": "the nav's content runs 12px from the left and 80px from the right (read from its outermost blocks: no .wrap): the page's container starts at 80px; 12 and 80px are not one margin; the margin is 64-120px at 1440px (one container, equal margins, 2px either way) (SR-6)",
+    "fix": "use one container on every section and the nav (.wrap): one margin left and right, 64-120px on a desktop, 16-24px on a phone",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "header.bar.wrap \"Skip to content Forge Heart Controls Con\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "section#top \"Forge Neo · Android · Windows Forge Neo \"",
+    "msg": "the section needs exactly one in-flow child .wrap (it has 3 in-flow children, 0 .wrap) (SR-6)",
+    "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "section#top \"Forge Neo · Android · Windows Forge Neo \""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "section#how \"Forge Heart controls on both screens Bui\"",
+    "msg": "the section needs exactly one in-flow child .wrap (it has 2 in-flow children, 0 .wrap) (and 6 more like it: \"Forge controls and outpu\", \"Forge Heart’s local conn\", \"MIT licensed Forge Heart\") (SR-6)",
+    "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "section#how \"Forge Heart controls on both screens Bui\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "header.bar.wrap > a.skip-link \"Skip to content\"",
+    "msg": "a box runs 12-153px, outside the container lines of the nav at 80-1360px: full width is for background layers and grounds only (SR-6)",
+    "fix": "keep it inside the container lines (.wrap): full width is for background layers and grounds only",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "header.bar.wrap > a.skip-link \"Skip to content\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "footer.foot.closing > div.wrap > p.foot-name \"Forge Heart\"",
+    "msg": "2 text blocks start on a left line at x 160, 80px from the container's left: text starts on the container's left, or on one split line (x 623, 732, 841) (also \"© 2026 Inigo. MIT licensed, no a\") (SR-6)",
+    "fix": "start the text on the container's left, or on the one split line every split shares",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "footer.foot.closing > div.wrap > p.foot-name \"Forge Heart\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "section#how > div.app-frame > figure.pc-window",
+    "msg": "a box over half the container wide runs 80-857px, not on the container's lines at 80-1360px (and 1 more like it: \"© 2026 Inigo. MIT licens\") (SR-6)",
+    "fix": "run the picture or box from the container's left line to its right line, or put it in a row or a split",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "section#how > div.app-frame > figure.pc-window"
+    ]
+   },
+   {
+    "check": "row-lines",
+    "where": "section#local > div.local-stage \"01Phone and PC controlsForge Heart sends\"",
+    "msg": "a row of 2 items: its items are 290/520px tall, not one height (2px either way) (SR-7)",
+    "fix": "start the row's first item on the container's left line and end its last on the right line, every item one height",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "row-lines"
+    ],
+    "wheres": [
+     "section#local > div.local-stage \"01Phone and PC controlsForge Heart sends\""
+    ]
+   },
+   {
+    "check": "row-lines",
+    "where": "footer.foot.closing > div.wrap > div.foot-cols \"Forge HeartDownload Forge HeartAll relea\"",
+    "msg": "a row of 3 items: its first item starts at 80px, the container's left line at 0px; its last item ends at 1360px, the container's right line at 1440px (2px either way) (SR-7)",
+    "fix": "start the row's first item on the container's left line and end its last on the right line, every item one height",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "row-lines"
+    ],
+    "wheres": [
+     "footer.foot.closing > div.wrap > div.foot-cols \"Forge HeartDownload Forge HeartAll relea\""
+    ]
+   },
+   {
+    "check": "split-pair",
+    "where": "section#questions > div.questions-stage \"What do I need?A Windows 11 PC with Forg\"",
+    "msg": "the split's columns are off the page's one pair of lines: its right column starts at x 756, on none of the split lines 623 (k=5), 732 (k=6), 841 (k=7) (SR-8)",
+    "fix": "start every split's right column on one shared line (wrap.left + k x (width + 24) / 12, k 5, 6 or 7; 6 on a place page) and end the left one 24px before it",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "split-pair"
+    ],
+    "wheres": [
+     "section#questions > div.questions-stage \"What do I need?A Windows 11 PC with Forg\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "section#questions \"Questions What do I need? A Windows 11 P\"",
+    "msg": "starts \"color\" (0.2 s) the moment it is scrolled into view (an IntersectionObserver) on summary",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "section#questions \"Questions What do I need? A Windows 11 P\""
+    ]
+   },
+   {
+    "check": "card-visual",
+    "where": "section#local > div.local-stage > div.local-copy \"01 Phone and PC controls Forge Heart sen\"",
+    "msg": "3 cards hold only text: no picture, icon, UI fragment or effect in any of them",
+    "fix": "give the cards a visual: an inset panel with a UI fragment, a photograph or real icons",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "card-visual"
+    ],
+    "wheres": [
+     "section#local > div.local-stage > div.local-copy \"01 Phone and PC controls Forge Heart sen\""
+    ]
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#how / main#main > section.section.section-features",
+    "msg": "150px between these sections, +90% against the median 79px of gaps at a change of ground",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-gaps"
+    ],
+    "wheres": [
+     "section#how / main#main > section.section.section-features"
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#top p.hero-action \"Download Forge Heart\"",
+    "msg": "starts at x 1064; the lines are 80 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#top p.hero-action \"Download Forge Heart\""
+    ]
+   },
+   {
+    "check": "edge-right",
+    "where": "#how figure.pc-window",
+    "msg": "ends at x 856.6; the right line is 1360",
+    "fix": "end it on the .wrap right line",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-right"
+    ],
+    "wheres": [
+     "#how figure.pc-window"
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#how figure.phone-window",
+    "msg": "starts at x 874.6; the lines are 80 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#how figure.phone-window"
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#download figure.download-visual",
+    "msg": "starts at x 756; the lines are 80 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#download figure.download-visual"
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#questions figure.questions-visual",
+    "msg": "starts at x 756; the lines are 80 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#questions figure.questions-visual"
+    ]
+   },
+   {
+    "check": "edge-right",
+    "where": "#how figure.phone-window",
+    "msg": "ends at x 330.4; the right line is 368.4",
+    "fix": "end it on the .wrap right line",
+    "widths": [
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-right"
+    ],
+    "wheres": [
+     "#how figure.phone-window"
+    ]
+   },
+   {
+    "check": "one-sided",
+    "where": "#how section.section.section-app \"Forge Heart controls on both scr\"",
+    "msg": "its visuals end at x 330.4, short of the right line 368.4",
+    "fix": "let the row reach both .wrap edges",
+    "widths": [
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "one-sided"
+    ],
+    "wheres": [
+     "#how section.section.section-app \"Forge Heart controls on both scr\""
+    ]
+   }
+  ],
+  "warns": [
+   {
+    "check": "flush",
+    "where": "footer.foot.closing > div.wrap > p.foot-name \"Forge Heart\"",
+    "msg": "its first line sits 14px under the top edge of footer.foot.closing, where the ground changes",
+    "fix": "give the section its padding at the edge where the ground changes (the closing call keeps a clear gap above the footer)",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "col-edge",
+    "where": "section#local > div.local-stage > figure.local-visual",
+    "msg": "the second column starts at 3 places: 732px (section#local), 756px (section#download, section#questions), 875px (section#how)",
+    "fix": "start the second column of every split on the same one or two grid columns",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#questions / footer.foot.closing",
+    "msg": "275px between these sections, +30% against the median 211px of gaps at a change of ground",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#how / main#main > section.section.section-features",
+    "msg": "uneven space at the edge of a band: 131px outside its edge, 79px inside it (the space on either side of a change of ground reads as one gap only when the two match)",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "main#main > section.section.section-features / section#local",
+    "msg": "uneven space at the edge of a band: 79px outside its edge, 132px inside it (the space on either side of a change of ground reads as one gap only when the two match)",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#source / section#download",
+    "msg": "uneven space at the edge of a band: 79px outside its edge, 132px inside it (the space on either side of a change of ground reads as one gap only when the two match)",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-length",
+    "where": "h1#hero-title \"Forge Neo on your phone and PC\"",
+    "msg": "a headline of 7 words on 4 lines at 52px: a paragraph set in display type",
+    "fix": "cut the heading to one short line (2 to 12 words) and move the rest into the text under it",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-length",
+    "where": "section#questions \"Questions\"",
+    "msg": "1 section over 90 words a screen outside the UI mocks (\"Questions\" 118); 63 words a screen across the page (444 words in 7 screens): a tech page says it in about 80 or fewer",
+    "fix": "cut every section to its heading, one line and the product UI: the UI says the rest; no second paragraph, no list of feature sentences",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "flush",
+    "where": "section#source > div.source-layout > div.source-visual > img \"img: Forge Heart's Windows pairing and a\"",
+    "msg": "its first line sits 14px under the top edge of section#source, where the ground changes",
+    "fix": "give the section its padding at the edge where the ground changes (the closing call keeps a clear gap above the footer)",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "no-visual",
+    "where": "section#how \"Forge Heart controls on both screens\"",
+    "msg": "pictures, effects and mocks cover 22% of this section; a feature section needs a visual (about 25% or more)",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "no-visual",
+    "where": "main#main > section.section.section-features \"Forge controls and output tools\"",
+    "msg": "pictures, effects and mocks cover 22% of this section; a feature section needs a visual (about 25% or more)",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "no-visual",
+    "where": "section#local \"Forge Heart’s local connection\"",
+    "msg": "pictures, effects and mocks cover 24% of this section; a feature section needs a visual (about 25% or more)",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "no-visual",
+    "where": "section#source \"Forge Heart source code\"",
+    "msg": "pictures, effects and mocks cover 24% of this section; a feature section needs a visual (about 25% or more)",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#local / section#source",
+    "msg": "54px between these sections, -32% against the median 79px of gaps at a change of ground",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "proximity",
+    "where": "section#questions > div.questions-stage > figure.questions-visual \"What do I need? A Windows 11 PC with For\"",
+    "msg": "stacked at this width, the visual starts 16px under the text and buttons above it (\"What do I need? A Windows 11 P\"): it reads glued to them",
+    "fix": "give the stacked split the section's own gap between text and visual (40px or more on a phone)",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "hole",
+    "where": "section#how \"Forge Heart controls on both screens\"",
+    "msg": "an empty hole 248x240px inside the section (28% of the screen's height), with content above and below it",
+    "fix": "close the empty space: move the content together, or give the space the visual it lacks",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   }
+  ],
+  "crashed": [],
+  "seconds": {
+   "consistency": 129,
+   "layout": 14
+  }
+ },
+ "open": [
+  {
+   "check": "empty-area",
+   "where": "footer.foot.closing \"Forge Heart\"",
+   "msg": "61% of the section is empty: 432px of empty rows between its content, 11% beside content that covers under half the container, in its 864px of rows (WARN over 35%, FAIL over 50%)",
+   "fix": "fill the section: a picture or a second column beside the words, or more of its own content; the section stays one or two screens tall (T-height)",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "empty-area"
+   ],
+   "wheres": [
+    "footer.foot.closing \"Forge Heart\""
+   ]
+  },
+  {
+   "check": "focus-visible",
+   "where": "div.source-layout > div.source-card:nth-of-type(3) > p.actions > a.button:nth-of-type(1) \"View the source\"",
+   "msg": "Tab stop 10, a \"View the source\": the focus lands on something you cannot see",
+   "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "focus-visible"
+   ],
+   "wheres": [
+    "div.source-layout > div.source-card:nth-of-type(3) > p.actions > a.button:nth-of-type(1) \"View the source\""
+   ]
+  },
+  {
+   "check": "focus-visible",
+   "where": "div.source-layout > div.source-card:nth-of-type(3) > p.actions > a.link:nth-of-type(2) \"Read the MIT license\"",
+   "msg": "Tab stop 11, a \"Read the MIT license\": the focus lands on something you cannot see",
+   "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "focus-visible"
+   ],
+   "wheres": [
+    "div.source-layout > div.source-card:nth-of-type(3) > p.actions > a.link:nth-of-type(2) \"Read the MIT license\""
+   ]
+  },
+  {
+   "check": "focus-visible",
+   "where": "div.download-layout:nth-of-type(2) > div.download-options > div.download-grid > a.download-card:nth-of-type(1) \"Windows installer Windows 11 · Forge Hea\"",
+   "msg": "Tab stop 12, a \"Windows installer Windows 11 · Forge Heart 1.3.2 D\": the focus lands on something you cannot see",
+   "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "focus-visible"
+   ],
+   "wheres": [
+    "div.download-layout:nth-of-type(2) > div.download-options > div.download-grid > a.download-card:nth-of-type(1) \"Windows installer Windows 11 · Forge Hea\""
+   ]
+  },
+  {
+   "check": "focus-visible",
+   "where": "div.download-layout:nth-of-type(2) > div.download-options > div.download-grid > a.download-card:nth-of-type(2) \"Android APK Android 7 or newer · ARM64 a\"",
+   "msg": "Tab stop 13, a \"Android APK Android 7 or newer · ARM64 and ARMv7 D\": the focus lands on something you cannot see",
+   "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "focus-visible"
+   ],
+   "wheres": [
+    "div.download-layout:nth-of-type(2) > div.download-options > div.download-grid > a.download-card:nth-of-type(2) \"Android APK Android 7 or newer · ARM64 a\""
+   ]
+  },
+  {
+   "check": "moment-none",
+   "where": "(the page)",
+   "msg": "a software page (--type) deals no moment: every kind carries one, two on a long page (moments.md)",
+   "fix": "deal one (moments.mjs pick --page software) and mount it in its own section",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "moment-none"
+   ],
+   "wheres": [
+    "(the page)"
+   ]
+  },
+  {
+   "check": "section-height",
+   "where": "footer.foot.closing \"Forge Heart Forge HeartDownload Forge He\"",
+   "msg": "the section's content does not fit it: its lowest content ends 888px below its top, past 828px (the section less 72px of bottom padding) (SR-2)",
+   "fix": "fit the content above the section's bottom padding (--padb), or make it two screens (.g2) in two groups",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-height"
+   ],
+   "wheres": [
+    "footer.foot.closing \"Forge Heart Forge HeartDownload Forge He\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "footer.foot.closing \"Forge Heart Forge HeartDownload Forge He\"",
+   "msg": "the content of section 8 runs 0px from the left and 0px from the right: the page's container starts at 80px; the margin is 64-120px at 1440px (one container, equal margins, 2px either way) (SR-6)",
+   "fix": "use one container on every section and the nav (.wrap): one margin left and right, 64-120px on a desktop, 16-24px on a phone",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "footer.foot.closing \"Forge Heart Forge HeartDownload Forge He\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "header.bar.wrap \"Skip to content Forge Heart Controls Con\"",
+   "msg": "the nav's content runs 12px from the left and 80px from the right (read from its outermost blocks: no .wrap): the page's container starts at 80px; 12 and 80px are not one margin; the margin is 64-120px at 1440px (one container, equal margins, 2px either way) (SR-6)",
+   "fix": "use one container on every section and the nav (.wrap): one margin left and right, 64-120px on a desktop, 16-24px on a phone",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "header.bar.wrap \"Skip to content Forge Heart Controls Con\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "section#top \"Forge Neo · Android · Windows Forge Neo \"",
+   "msg": "the section needs exactly one in-flow child .wrap (it has 3 in-flow children, 0 .wrap) (SR-6)",
+   "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "section#top \"Forge Neo · Android · Windows Forge Neo \""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "section#how \"Forge Heart controls on both screens Bui\"",
+   "msg": "the section needs exactly one in-flow child .wrap (it has 2 in-flow children, 0 .wrap) (and 6 more like it: \"Forge controls and outpu\", \"Forge Heart’s local conn\", \"MIT licensed Forge Heart\") (SR-6)",
+   "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "section#how \"Forge Heart controls on both screens Bui\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "header.bar.wrap > a.skip-link \"Skip to content\"",
+   "msg": "a box runs 12-153px, outside the container lines of the nav at 80-1360px: full width is for background layers and grounds only (SR-6)",
+   "fix": "keep it inside the container lines (.wrap): full width is for background layers and grounds only",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "header.bar.wrap > a.skip-link \"Skip to content\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "footer.foot.closing > div.wrap > p.foot-name \"Forge Heart\"",
+   "msg": "2 text blocks start on a left line at x 160, 80px from the container's left: text starts on the container's left, or on one split line (x 623, 732, 841) (also \"© 2026 Inigo. MIT licensed, no a\") (SR-6)",
+   "fix": "start the text on the container's left, or on the one split line every split shares",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "footer.foot.closing > div.wrap > p.foot-name \"Forge Heart\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "section#how > div.app-frame > figure.pc-window",
+   "msg": "a box over half the container wide runs 80-857px, not on the container's lines at 80-1360px (and 1 more like it: \"© 2026 Inigo. MIT licens\") (SR-6)",
+   "fix": "run the picture or box from the container's left line to its right line, or put it in a row or a split",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "section#how > div.app-frame > figure.pc-window"
+   ]
+  },
+  {
+   "check": "row-lines",
+   "where": "section#local > div.local-stage \"01Phone and PC controlsForge Heart sends\"",
+   "msg": "a row of 2 items: its items are 290/520px tall, not one height (2px either way) (SR-7)",
+   "fix": "start the row's first item on the container's left line and end its last on the right line, every item one height",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "row-lines"
+   ],
+   "wheres": [
+    "section#local > div.local-stage \"01Phone and PC controlsForge Heart sends\""
+   ]
+  },
+  {
+   "check": "row-lines",
+   "where": "footer.foot.closing > div.wrap > div.foot-cols \"Forge HeartDownload Forge HeartAll relea\"",
+   "msg": "a row of 3 items: its first item starts at 80px, the container's left line at 0px; its last item ends at 1360px, the container's right line at 1440px (2px either way) (SR-7)",
+   "fix": "start the row's first item on the container's left line and end its last on the right line, every item one height",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "row-lines"
+   ],
+   "wheres": [
+    "footer.foot.closing > div.wrap > div.foot-cols \"Forge HeartDownload Forge HeartAll relea\""
+   ]
+  },
+  {
+   "check": "split-pair",
+   "where": "section#questions > div.questions-stage \"What do I need?A Windows 11 PC with Forg\"",
+   "msg": "the split's columns are off the page's one pair of lines: its right column starts at x 756, on none of the split lines 623 (k=5), 732 (k=6), 841 (k=7) (SR-8)",
+   "fix": "start every split's right column on one shared line (wrap.left + k x (width + 24) / 12, k 5, 6 or 7; 6 on a place page) and end the left one 24px before it",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "split-pair"
+   ],
+   "wheres": [
+    "section#questions > div.questions-stage \"What do I need?A Windows 11 PC with Forg\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "section#questions \"Questions What do I need? A Windows 11 P\"",
+   "msg": "starts \"color\" (0.2 s) the moment it is scrolled into view (an IntersectionObserver) on summary",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "section#questions \"Questions What do I need? A Windows 11 P\""
+   ]
+  },
+  {
+   "check": "card-visual",
+   "where": "section#local > div.local-stage > div.local-copy \"01 Phone and PC controls Forge Heart sen\"",
+   "msg": "3 cards hold only text: no picture, icon, UI fragment or effect in any of them",
+   "fix": "give the cards a visual: an inset panel with a UI fragment, a photograph or real icons",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "card-visual"
+   ],
+   "wheres": [
+    "section#local > div.local-stage > div.local-copy \"01 Phone and PC controls Forge Heart sen\""
+   ]
+  },
+  {
+   "check": "section-gaps",
+   "where": "section#how / main#main > section.section.section-features",
+   "msg": "150px between these sections, +90% against the median 79px of gaps at a change of ground",
+   "fix": "use one gap between sections (all within 25% of each other)",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-gaps"
+   ],
+   "wheres": [
+    "section#how / main#main > section.section.section-features"
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#top p.hero-action \"Download Forge Heart\"",
+   "msg": "starts at x 1064; the lines are 80 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#top p.hero-action \"Download Forge Heart\""
+   ]
+  },
+  {
+   "check": "edge-right",
+   "where": "#how figure.pc-window",
+   "msg": "ends at x 856.6; the right line is 1360",
+   "fix": "end it on the .wrap right line",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-right"
+   ],
+   "wheres": [
+    "#how figure.pc-window"
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#how figure.phone-window",
+   "msg": "starts at x 874.6; the lines are 80 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#how figure.phone-window"
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#download figure.download-visual",
+   "msg": "starts at x 756; the lines are 80 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#download figure.download-visual"
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#questions figure.questions-visual",
+   "msg": "starts at x 756; the lines are 80 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#questions figure.questions-visual"
+   ]
+  },
+  {
+   "check": "edge-right",
+   "where": "#how figure.phone-window",
+   "msg": "ends at x 330.4; the right line is 368.4",
+   "fix": "end it on the .wrap right line",
+   "widths": [
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-right"
+   ],
+   "wheres": [
+    "#how figure.phone-window"
+   ]
+  },
+  {
+   "check": "one-sided",
+   "where": "#how section.section.section-app \"Forge Heart controls on both scr\"",
+   "msg": "its visuals end at x 330.4, short of the right line 368.4",
+   "fix": "let the row reach both .wrap edges",
+   "widths": [
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "one-sided"
+   ],
+   "wheres": [
+    "#how section.section.section-app \"Forge Heart controls on both scr\""
+   ]
+  }
+ ],
+ "waived": [],
+ "warnCount": 16,
+ "at": "2026-12-26T19:40:32.346Z"
+}

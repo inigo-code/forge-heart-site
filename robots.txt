@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://inigo-code.github.io/forge-heart-site/sitemap.xml

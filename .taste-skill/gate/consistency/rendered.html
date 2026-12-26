@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en" data-type="software" class="js m-enter"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="page-type" content="software">
+  <meta name="site-kind" content="software">
+  <title>Forge Heart: Forge Neo on Android and Windows</title>
+  <meta name="description" content="Control one local Forge Neo PC from Android or a focused Windows app. Open source, paired-device access, persistent jobs, and the same Forge controls on both screens.">
+  <meta name="theme-color" content="#1c2833">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Forge Heart">
+  <meta property="og:description" content="Your local Forge Neo, from your phone and your PC. Open source for Android and Windows.">
+  <meta property="og:image" content="https://inigo-code.github.io/forge-heart-site/assets/preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/forge-heart.png" type="image/png">
+  <link rel="stylesheet" href="heart.css">
+  <link rel="stylesheet" href="site.css">
+  <script>document.documentElement.classList.add('js','m-enter')</script>
+</head>
+<body>
+<header class="bar wrap nav">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <a class="brand" href="#top" aria-label="Forge Heart, back to top"><img src="assets/forge-heart.png" width="40" height="40" alt="">Forge Heart</a>
+  <nav aria-label="Primary" id="site-menu">
+    <a href="#how">Controls</a>
+    <a href="#local">Connection</a>
+    <a href="#source">Source</a>
+    <a href="#questions" aria-current="page">Questions</a>
+  </nav><button class="menu-button" type="button" aria-controls="site-menu" aria-expanded="false" aria-label="Menu"><span aria-hidden="true"></span></button>
+  <a class="button button-small" href="#download">Download Forge Heart</a>
+</header>
+
+<main id="main">
+  <section id="top" class="hero wrap" aria-labelledby="hero-title" data-enter="">
+    <div class="hero-copy">
+      <p class="eyebrow" data-reveal="">Forge Neo · Android · Windows</p>
+      <h1 id="hero-title" class="h1" data-reveal="" style="--i:1">Forge Neo on your phone and PC</h1>
+      <p class="lede" data-reveal="" style="--i:2">Connect to one local Forge Neo installation, set up a job, and keep it running from either screen.</p>
+      <p class="release-line" data-reveal="" style="--i:3">Version 1.3.2 · free and open source</p>
+    </div>
+
+    <div class="triptych" aria-label="Forge Heart on Android and Windows" data-reveal="" style="--i:2">
+      <figure class="triptych-set" data-set="0" aria-hidden="true">
+        <img class="screen screen-pc" src="assets/pc-make.webp" width="1120" height="768" alt="Forge Heart for Windows with prompt, sampler, size, and generation controls." fetchpriority="high">
+        <img class="screen screen-phone" src="assets/phone-make.webp" width="1120" height="753" alt="Forge Heart for Android showing prompt and generation controls.">
+        <img class="screen screen-pair" src="assets/pc-controls.webp" width="1020" height="620" alt="Forge Heart's generation controls in the Windows app.">
+      </figure>
+      <figure class="triptych-set is-active" data-set="1" aria-hidden="false">
+        <img class="sample sample-one" src="assets/harbour.webp" width="1024" height="1024" alt="A harbour generated through Forge Neo.">
+        <img class="sample sample-two" src="assets/owl.webp" width="1024" height="1024" alt="An owl image generated through Forge Neo.">
+        <img class="sample sample-three" src="assets/bridge.webp" width="1024" height="1024" alt="A bridge scene generated through Forge Neo.">
+      </figure>
+      <button class="triptych-pause" type="button" aria-label="Pause product screens" aria-pressed="false"><span aria-hidden="true">Ⅱ</span></button>
+    </div>
+
+    <p class="hero-action" data-reveal="" style="--i:3"><a class="button button-wide" href="#download">Download Forge Heart</a></p>
+  </section>
+
+  <section id="how" class="section section-app wrap" aria-labelledby="how-title">
+    <div class="head">
+      <h2 id="how-title" class="h2" data-reveal="">Forge Heart controls on both screens</h2>
+      <p data-reveal="" style="--i:1">Build the prompt once, choose a model, and send the job. The Android app and Windows window share the same settings and queue.</p>
+    </div>
+    <div class="app-frame" data-reveal="" style="--i:1">
+      <figure class="pc-window"><img src="assets/pc-controls.webp" width="1020" height="620" alt="Forge Heart's Windows Make controls at desktop size." loading="lazy"></figure>
+      <figure class="phone-window"><img src="assets/phone-controls.webp" width="1080" height="600" alt="Forge Heart's Android Make controls in the phone interface." loading="lazy"></figure>
+    </div>
+  </section>
+
+  <section class="section section-features ground-surface wrap" aria-labelledby="features-title">
+      <div class="head">
+        <h2 id="features-title" class="h2" data-reveal="">Forge controls and output tools</h2>
+        <p data-reveal="" style="--i:1">Forge Heart reads Forge Neo’s controls instead of replacing them with a smaller fixed interface.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature" data-reveal="">
+          <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 4h14v16H5zM8 8h8M8 12h8M8 16h5"></path></svg></span>
+          <h3 class="h3">Text and image jobs</h3>
+          <p>Run text, image and upscale jobs with Forge’s sampler, seed, size, Hires. fix and extension settings.</p>
+        </article>
+        <article class="feature" data-reveal="" style="--i:1">
+          <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 6h16v12H4zM8 6v12M16 6v12M4 10h16"></path></svg></span>
+          <h3 class="h3">The Forge job queue</h3>
+          <p>Jobs stay on the PC, with live progress and previews while the phone sleeps.</p>
+        </article>
+        <article class="feature" data-reveal="" style="--i:2">
+          <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 5h18v14H3zM6 16l4-5 3 3 2-2 3 4M16 8h.01"></path></svg></span>
+          <h3 class="h3">Forge pictures and models</h3>
+          <p>Search output folders, inspect generation settings, change checkpoints and send older prompts back to Make.</p>
+        </article>
+      </div>
+      <div class="output-strip" data-reveal="" style="--i:2">
+        <img src="assets/output-visual.webp" width="1500" height="420" alt="A set of images generated through Forge Neo and opened from Forge Heart." loading="lazy">
+      </div>
+  </section>
+
+  <section id="local" class="section section-local wrap" aria-labelledby="local-title">
+    <div class="head">
+      <h2 id="local-title" class="h2" data-reveal="">Forge Heart’s local connection</h2>
+      <p data-reveal="" style="--i:1">The helper answers only paired phones. At home it uses Wi-Fi; away from home it can use your own Tailscale network.</p>
+    </div>
+    <div class="local-stage" data-reveal="" style="--i:1">
+      <div class="local-copy">
+        <article><span class="step">01</span><h3>Phone and PC controls</h3><p>Forge Heart sends prompts, model choices and generation settings to the helper.</p></article>
+        <article><span class="step">02</span><h3>Pair once, then reconnect</h3><p>The helper accepts only devices paired from the PC screen.</p></article>
+        <article><span class="step">03</span><h3>Forge Neo does the work</h3><p>The PC keeps the queue and the generated files in Forge’s output folders.</p></article>
+      </div>
+      <figure class="local-visual"><img src="assets/pc-phones.webp" width="1120" height="753" alt="Forge Heart's Windows pairing screen for phones." loading="lazy"></figure>
+    </div>
+  </section>
+
+  <section id="source" class="section section-source ground-inverse wrap" aria-labelledby="source-title">
+    <div class="source-layout">
+      <div class="source-visual" data-reveal=""><img src="assets/source-visual.webp" width="1040" height="690" alt="Forge Heart's Windows pairing and app management screen."></div>
+      <div class="head">
+        <p class="eyebrow" data-reveal="">MIT licensed</p>
+        <h2 id="source-title" class="h2" data-reveal="" style="--i:1">Forge Heart source code</h2>
+        <p data-reveal="" style="--i:2">The Android app, Windows app, helper and installer scripts are public. The optional private add-on is not part of the public build or repository.</p>
+      </div>
+      <div class="source-card" data-reveal="" style="--i:2">
+        <ul class="source-tree"><li><strong>app/</strong><span>Expo · Android</span></li><li><strong>pc/</strong><span>React · Windows</span></li><li><strong>helper/</strong><span>Python · queue and pairing</span></li><li><strong>tools/</strong><span>Build and installer scripts</span></li></ul>
+        <p class="actions"><a class="button" href="https://github.com/inigo-code/forge-heart">View the source</a><a class="link" href="https://github.com/inigo-code/forge-heart/blob/main/LICENSE">Read the MIT license</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="download" class="section section-download wrap" aria-labelledby="download-title">
+    <div class="head">
+      <h2 id="download-title" class="h2" data-reveal="">Download Forge Heart 1.3.2</h2>
+      <p data-reveal="" style="--i:1">Install the Windows helper first, then pair the Android app. The public release runs the base Forge Heart app without private add-ons.</p>
+    </div>
+    <div class="download-layout">
+      <figure class="download-visual" data-reveal=""><img src="assets/download-visual.webp" width="760" height="520" alt="Forge Heart pairing screen and app mark."></figure>
+      <div class="download-options">
+      <div class="download-grid">
+      <a class="download-card" href="https://github.com/inigo-code/forge-heart/releases/latest/download/Forge-Heart-Setup.exe" data-reveal="">
+        <span class="download-icon" aria-hidden="true">PC</span>
+        <span><strong>Windows installer</strong><small>Windows 11 · Forge Heart 1.3.2</small></span>
+        <span class="download-go">Download</span>
+      </a>
+      <a class="download-card" href="https://github.com/inigo-code/forge-heart/releases/latest/download/ForgeHeart.apk" data-reveal="" style="--i:1">
+        <span class="download-icon android-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M17.6 9.48 19.44 6.3c.16-.31.04-.69-.26-.85-.29-.15-.65-.06-.83.22l-1.88 3.24a11.43 11.43 0 0 0-8.94 0L5.65 5.67c-.19-.28-.55-.37-.84-.22-.3.16-.42.54-.26.85L6.4 9.48A10.78 10.78 0 0 0 1 18h22a10.78 10.78 0 0 0-5.4-8.52ZM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5Zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5Z"></path></svg></span>
+        <span><strong>Android APK</strong><small>Android 7 or newer · ARM64 and ARMv7</small></span>
+        <span class="download-go">Download</span>
+      </a>
+      </div>
+      <p class="release-link"><a class="link" href="https://github.com/inigo-code/forge-heart/releases">See release notes and checksums</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="questions" class="section section-questions wrap" aria-labelledby="questions-title">
+    <div class="head"><h2 id="questions-title" class="h2" data-reveal="">Questions</h2></div>
+    <div class="questions-stage">
+      <div class="questions-copy">
+    <div class="faq-list">
+      <details name="faq" open=""><summary>What do I need?</summary><p>A Windows 11 PC with Forge Neo and an Android phone. Forge Heart can help find, install, start, stop and repair Forge Neo on Windows.</p></details>
+      <details name="faq"><summary>Does the phone generate images?</summary><p>No. The PC helper sends jobs to Forge Neo on the PC and keeps the queue there. The phone is a paired control surface.</p></details>
+      <details name="faq"><summary>Do prompts leave the local network?</summary><p>No cloud service is used for prompts or pictures. The app connects directly to the helper over home Wi-Fi or a private Tailscale connection.</p></details>
+      <details name="faq"><summary>Can I use my Forge extensions?</summary><p>Yes. Forge Heart reads Forge’s own control schema, so ordinary extensions appear in the app without a custom screen.</p></details>
+    </div>
+    <p class="questions-action"><a class="button" href="#download">Download Forge Heart</a></p>
+      </div>
+      <figure class="questions-visual"><img src="assets/questions-visual.webp" width="720" height="520" alt="Forge Heart's Android control screen."></figure>
+    </div>
+  </section>
+</main>
+
+<footer class="foot closing">
+  <div class="wrap">
+    <p class="foot-name" aria-hidden="true">Forge Heart</p>
+    <div class="foot-cols">
+      <nav aria-label="Forge Heart"><h3>Forge Heart</h3><a href="#download">Download Forge Heart</a><a href="https://github.com/inigo-code/forge-heart/releases">All releases</a><a href="https://github.com/inigo-code/forge-heart">Source code</a><a href="privacy.html">Privacy</a></nav>
+      <nav aria-label="Build"><h3>Build</h3><a href="https://github.com/inigo-code/forge-heart/blob/main/README.md">Build from source</a><a href="https://github.com/inigo-code/forge-heart/blob/main/LICENSE">MIT license</a><a href="https://github.com/inigo-code/forge-heart/issues">Report an issue</a></nav>
+      <nav aria-label="Heart Apps"><h3>Heart Apps</h3><a href="https://inigo-code.github.io/">All Heart Apps</a><a href="https://github.com/inigo-code">GitHub</a><a href="mailto:inigo@tosstheworld.org?subject=Forge%20Heart">Email the maker</a></nav>
+    </div>
+    <div class="foot-last"><p>© 2026 Inigo. MIT licensed, no ads.</p><a href="#top">Back to the top</a></div>
+  </div>
+</footer>
+<script src="heart.js" defer=""></script>
+<script src="site.js" defer=""></script>
+
+
+</body></html>
