@@ -27,6 +27,7 @@
   <a class="brand" href="#top" aria-label="Forge Heart, back to top"><img src="assets/forge-heart.png" width="40" height="40" alt="">Forge Heart</a>
   <nav aria-label="Primary">
     <a href="#how">Controls</a>
+    <a href="#inigo">Inigo Prompt</a>
     <a href="#local">Connection</a>
     <a href="#source">Source</a>
     <a href="#questions">Questions</a>
@@ -92,10 +93,28 @@
           <h3 class="h3">Forge pictures and models</h3>
           <p>Search output folders, inspect generation settings, change checkpoints and send older prompts back to Make.</p>
         </article>
+        <article class="feature" data-reveal style="--i:3">
+          <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4zM8 9h8M8 13h5M16 17l3-3-3-3"/></svg></span>
+          <h3 class="h3">Inigo Prompt</h3>
+          <p>Write complete scenes from the phone or PC, with an adult-only guard for revealing generations.</p>
+        </article>
       </div>
       <div class="output-strip" data-reveal style="--i:2">
         <img src="assets/output-visual.webp" width="1500" height="420" alt="A set of images generated through Forge Neo and opened from Forge Heart." loading="lazy">
       </div>
+  </section>
+
+  <section id="inigo" class="section section-inigo ground-inverse wrap" aria-labelledby="inigo-title">
+    <div class="inigo-layout">
+      <div class="inigo-copy">
+        <p class="eyebrow">Built into the public release</p>
+        <h2 id="inigo-title" class="h2">Inigo Prompt for Forge Heart</h2>
+        <p>Choose a character, place, outfit and scene on either screen. Forge Heart keeps your own prompt and appends the generated scene.</p>
+        <ul class="ticks"><li>Adult-only safeguard for revealing scenes</li><li>Per-detail locks and random generation</li><li>Same controls on Android and Windows</li><li>Recent scenes available on both apps</li></ul>
+        <p class="actions"><a class="button" href="#download">Download Forge Heart</a><a class="link" href="https://github.com/inigo-code/forge-heart/tree/main/helper/forge_heart/addons">View the add-on source</a></p>
+      </div>
+      <figure class="inigo-visual"><img src="assets/pc-make.webp" width="1120" height="768" alt="Inigo Prompt controls inside Forge Heart on Windows." loading="lazy"></figure>
+    </div>
   </section>
 
   <section id="local" class="section section-local wrap" aria-labelledby="local-title">
@@ -119,7 +138,7 @@
       <div class="head">
         <p class="eyebrow" data-reveal>MIT licensed</p>
         <h2 id="source-title" class="h2" data-reveal style="--i:1">Forge Heart source code</h2>
-        <p data-reveal style="--i:2">The Android app, Windows app, helper and installer scripts are public. The optional private add-on is not part of the public build or repository.</p>
+        <p data-reveal style="--i:2">The Android app, Windows app, helper, installer scripts and Inigo Prompt are public. Revealing Inigo scenes enforce an adult-only character safeguard.</p>
       </div>
       <div class="source-card" data-reveal style="--i:2">
         <ul class="source-tree"><li><strong>app/</strong><span>Expo · Android</span></li><li><strong>pc/</strong><span>React · Windows</span></li><li><strong>helper/</strong><span>Python · queue and pairing</span></li><li><strong>tools/</strong><span>Build and installer scripts</span></li></ul>
@@ -130,8 +149,8 @@
 
   <section id="download" class="section section-download wrap" aria-labelledby="download-title">
     <div class="head">
-      <h2 id="download-title" class="h2" data-reveal>Download Forge Heart 1.3.2</h2>
-      <p data-reveal style="--i:1">Install the Windows helper first, then pair the Android app. The public release runs the base Forge Heart app without private add-ons.</p>
+      <h2 id="download-title" class="h2" data-reveal>Download Forge Heart 1.3.3</h2>
+      <p data-reveal style="--i:1">Install the Windows helper first, then pair the Android app. Inigo Prompt is included with its adult-only safeguard.</p>
     </div>
     <div class="download-layout">
       <figure class="download-visual" data-reveal><img src="assets/download-visual.webp" width="760" height="520" alt="Forge Heart pairing screen and app mark."></figure>
@@ -139,7 +158,7 @@
       <div class="download-grid">
       <a class="download-card" href="https://github.com/inigo-code/forge-heart/releases/latest/download/Forge-Heart-Setup.exe" data-reveal>
         <span class="download-icon" aria-hidden="true">PC</span>
-        <span><strong>Windows installer</strong><small>Windows 11 · Forge Heart 1.3.2</small></span>
+        <span><strong>Windows installer</strong><small>Windows 11 · Forge Heart 1.3.3</small></span>
         <span class="download-go">Download</span>
       </a>
       <a class="download-card" href="https://github.com/inigo-code/forge-heart/releases/latest/download/ForgeHeart.apk" data-reveal style="--i:1">
@@ -162,6 +181,7 @@
       <details name="faq"><summary>Does the phone generate images?</summary><p>No. The PC helper sends jobs to Forge Neo on the PC and keeps the queue there. The phone is a paired control surface.</p></details>
       <details name="faq"><summary>Do prompts leave the local network?</summary><p>No cloud service is used for prompts or pictures. The app connects directly to the helper over home Wi-Fi or a private Tailscale connection.</p></details>
       <details name="faq"><summary>Can I use my Forge extensions?</summary><p>Yes. Forge Heart reads Forge’s own control schema, so ordinary extensions appear in the app without a custom screen.</p></details>
+      <details name="faq"><summary>Is Inigo Prompt included?</summary><p>Yes. The public build includes Inigo Prompt. Revealing generations are restricted to characters on its adult-only allow-list, both in the helper and inside the extension.</p></details>
     </div>
     <p class="questions-action"><a class="button" href="#download">Download Forge Heart</a></p>
       </div>

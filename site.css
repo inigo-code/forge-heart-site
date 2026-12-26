@@ -65,13 +65,19 @@ main > .section, footer.foot { height: 100svh; min-height: 0; padding-block: cla
 .phone-window { position: static; width: 100%; height: 84%; overflow: hidden; border-radius: 24px; border: 7px solid #0f171f; box-shadow: 0 28px 60px -20px rgb(0 0 0 / .82); }
 .phone-window img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
 
-.feature-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.feature-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
 .feature { min-height: 220px; padding: clamp(1.5rem, 3vw, 2.25rem); background: var(--surface); display: grid; align-content: start; gap: 14px; }
 .feature-icon { display: grid; place-items: center; width: 42px; height: 42px; border-radius: 12px; color: var(--accent); background: rgb(241 183 106 / .1); }
 .feature-icon svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
 .feature p { color: var(--muted); }
 .output-strip { display: grid; grid-template-columns: 1fr; margin-top: 18px; }
 .output-strip img { width: 100%; height: min(22svh, 205px); object-fit: cover; border-radius: 16px; }
+
+.inigo-layout { height: 100%; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: center; gap: 24px; }
+.inigo-copy { display: grid; gap: 18px; max-width: 34rem; }
+.inigo-copy .ticks { margin-block: 4px; }
+.inigo-visual { height: min(60svh, 560px); overflow: hidden; border-radius: 24px; border: 1px solid var(--line-strong); box-shadow: var(--shadow); }
+.inigo-visual img { width: 100%; height: 100%; object-fit: cover; object-position: left top; }
 
 .local-stage { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; align-items: start; }
 .local-visual { height: min(58svh, 520px); overflow: hidden; border-radius: 20px; border: 1px solid var(--line-strong); box-shadow: var(--shadow); }
@@ -134,8 +140,9 @@ main > .section, footer.foot { height: 100svh; min-height: 0; padding-block: cla
   .triptych { grid-column: 2; height: min(63svh, 600px); }
   .hero-action { grid-column: 1 / -1; padding-bottom: 0; }
   .app-frame { height: min(48svh, 500px); }
-  .feature-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .feature { min-height: 200px; padding: 18px; }
+  .feature-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .feature { min-height: 190px; padding: 16px; }
+  .inigo-layout { grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); }
   .local-stage { grid-template-columns: 1fr; }
   .local-visual { display: none; }
   .connection { grid-template-columns: 1fr; gap: 10px; }
@@ -177,6 +184,9 @@ main > .section, footer.foot { height: 100svh; min-height: 0; padding-block: cla
   .feature-icon svg { width: 20px; height: 20px; }
   .feature h3, .feature p { grid-column: 2; }
   .feature p { font-size: 1rem; line-height: 1.45; }
+  .inigo-layout { grid-template-columns: 1fr; gap: 16px; }
+  .inigo-copy { gap: 12px; }
+  .inigo-visual { height: 34svh; min-height: 220px; }
   .output-strip { grid-template-columns: 1fr; margin-top: 12px; }
   .output-strip img { height: 20svh; max-height: 170px; }
   .output-strip img:not(:first-child) { display: none; }
