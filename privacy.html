@@ -5,25 +5,38 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
   <title>Privacy · Forge Heart</title>
-  <meta name="description" content="Privacy information for Forge Heart and this GitHub Pages site.">
+  <meta name="description" content="What Forge Heart and this site do with your prompts, pictures and details.">
   <meta name="theme-color" content="#1c2833">
+  <link rel="canonical" href="https://inigo-code.github.io/forge-heart-site/privacy.html">
   <link rel="icon" href="assets/forge-heart.png" type="image/png">
+  <link rel="preload" href="assets/archivo-title.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/archivo-text.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="heart.css">
   <link rel="stylesheet" href="site.css">
 </head>
 <body>
-<a class="skip-link" href="#privacy">Skip to content</a>
-<header class="bar wrap"><a class="brand" href="index.html"><img src="assets/forge-heart.png" width="40" height="40" alt="">Forge Heart</a><a class="button button-small" href="index.html">Back to the site</a></header>
-<main id="privacy" class="section wrap">
-  <div class="head"><h1 class="h1">Privacy</h1><p>Forge Heart is designed to keep prompts, models and pictures on your own computer.</p></div>
-  <div class="copy" style="max-width:48rem;display:grid;gap:1.25rem;padding-bottom:var(--section)">
-    <p><strong>The website.</strong> This GitHub Pages site has no analytics, account system, cookies or tracking scripts.</p>
-    <p><strong>The app.</strong> The phone connects to the Windows helper over a home network or your private Tailscale network. The helper passes jobs to Forge Neo on the PC. Prompts and pictures are not uploaded to Forge Heart servers.</p>
-    <p><strong>Optional services.</strong> Civitai searches or downloads only when you choose to use them and supply the required key. Forge Neo and any extensions you install have their own network and privacy behaviour.</p>
-    <p><strong>Source and releases.</strong> Downloads are served by GitHub Releases. GitHub may keep its normal request logs.</p>
-    <p><strong>Contact.</strong> For a privacy question, use <a href="mailto:inigo@tosstheworld.org?subject=Forge%20Heart%20privacy">email</a>.</p>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar wrap" id="top">
+  <a class="brand" href="./"><img src="assets/forge-heart.png" width="40" height="40" alt="">Forge Heart</a>
+  <a class="button button-small" href="./#get">Download</a>
+</header>
+
+<main id="main">
+<div class="page wrap">
+  <h1 class="h1">Privacy</h1>
+  <div class="copy">
+    <section><h2>Your prompts and pictures</h2><p>They stay on your PC and your phone. Forge Heart has no server of its own, so there is nowhere for them to be sent.</p></section>
+    <section><h2>Between the phone and the PC</h2><p>The phone talks to your PC over your home network, or over your own private Tailscale network when you’re away. If you use Tailscale, its own privacy terms cover that connection.</p></section>
+    <section><h2>Civitai</h2><p>Forge Heart contacts Civitai only when you search for a model or download one there, with the key you give it.</p></section>
+    <section><h2>Forge Neo and extensions</h2><p>Forge Neo, and any extension you install, are separate programs. What they send or fetch is up to them.</p></section>
+    <section><h2>Downloads</h2><p>The app and Forge Neo come from GitHub, the first models from Hugging Face, and Tailscale from Tailscale. Each may keep its usual record of requests.</p></section>
+    <section><h2>This site</h2><p>No cookies, no accounts and nothing that tracks you.</p></section>
+    <section><h2>Ask</h2><p>Write to <a href="mailto:inigo@tosstheworld.org?subject=Forge%20Heart%20privacy">inigo@tosstheworld.org</a>.</p></section>
   </div>
+</div>
 </main>
-<footer class="foot"><div class="wrap"><div class="foot-last"><p>© 2026 Inigo. Forge Heart.</p><a href="index.html">Back to Forge Heart</a></div></div></footer>
+
+<footer class="foot"><div class="wrap"><div class="foot-last"><p>© 2026 Inigo. Forge Neo is a separate project by Haoming02.</p><a href="./">Back to Forge Heart</a></div></div></footer>
+<script src="heart.js"></script>
 </body>
 </html>
