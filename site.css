@@ -100,6 +100,20 @@
 .queue .corner { position: absolute; left: 4.5%; bottom: 7%; width: min(50%, 292px); border-radius: 11px; box-shadow: 0 0 0 1px #3a4d5d, 0 26px 44px -18px rgb(4 9 14 / 0.95); }
 .row-media:hover .hand img { transform: none; }
 
+/* The app's own before and after, in its place on the screen. The slider reaches half a knob past each side, so its thumb and the line keep together. */
+.bigger { padding-block: clamp(1.75rem, 2.8vw, 2.25rem) 0; }
+.row-media.bigger .hand { --w: min(80%, 400px); width: var(--w); margin-bottom: calc(var(--w) * -0.687); }
+.whole { white-space: nowrap; }
+.compare { --at: 50; position: absolute; left: calc(17.5 * var(--u)); top: calc(102 * var(--u)); width: calc(355 * var(--u)); height: calc(464 * var(--u)); }
+.compare-before { position: absolute; inset: 0; clip-path: inset(0 calc(100% - var(--at) * 1%) 0 0); }
+.compare-before img { width: 100%; height: 100%; }
+.compare-line { position: absolute; top: 0; bottom: 0; left: calc(var(--at) * 1%); width: calc(3 * var(--u)); margin-left: calc(-1.5 * var(--u)); background: #fff; pointer-events: none; }
+.compare-line svg { position: absolute; left: 50%; top: 50%; width: calc(44 * var(--u)); height: calc(44 * var(--u)); padding: calc(12 * var(--u)); border-radius: 50%; background: #fff; fill: #1b2530; transform: translate(-50%, -50%); }
+.compare input { -webkit-appearance: none; appearance: none; position: absolute; top: 0; left: calc(-22 * var(--u)); width: calc(100% + 44 * var(--u)); height: 100%; margin: 0; opacity: 0; cursor: ew-resize; touch-action: pan-y; }
+.compare input::-webkit-slider-thumb { -webkit-appearance: none; width: calc(44 * var(--u)); height: calc(464 * var(--u)); }
+.compare input::-moz-range-thumb { border: 0; width: calc(44 * var(--u)); height: calc(464 * var(--u)); }
+.compare input:focus-visible + .compare-line svg { box-shadow: 0 0 0 3px #1b2530, 0 0 0 6px var(--accent); }
+
 /* ---------- the PC ---------- */
 .more { margin-top: clamp(2.5rem, 4.5vw, 4rem); }
 .more dt { font-size: 1.125rem; }
@@ -161,6 +175,7 @@
   .four::-webkit-scrollbar { display: none; }
   .four li { scroll-snap-align: start; }
   .row .row-media .hand { width: min(68%, 270px); }
+  .row .row-media.bigger .hand { --w: min(84%, 340px); width: var(--w); }
   .queue .hand { margin-right: 5%; margin-bottom: -125px; }
   .queue .corner { left: 5%; width: 66%; bottom: 5%; }
 }

@@ -93,9 +93,9 @@
       <li><div class="hand"><img src="assets/ph-pictures.webp" width="780" height="1804" loading="lazy" alt="Pictures: today’s pictures in a grid, with search and favourites."></div>
         <h3>Pictures</h3><p>Everything in Forge’s output folders. Search by prompt, keep favourites, and send a picture’s settings back to Make.</p></li>
       <li><div class="hand"><img src="assets/ph-models.webp" width="780" height="1804" loading="lazy" alt="Models: LoRAs with their preview pictures and trigger words."></div>
-        <h3>Models</h3><p>LoRAs, checkpoints and embeddings with their previews and trigger words, a touch away from the prompt.</p></li>
-      <li><div class="hand"><img src="assets/ph-forge.webp" width="780" height="1804" loading="lazy" alt="Forge: memory in use, stop and free memory, and every setting."></div>
-        <h3>Forge</h3><p>Start it, stop it and free its memory. Search all its settings, or open its own pages without leaving the app.</p></li>
+        <h3>Models</h3><p>LoRAs, checkpoints and embeddings, a touch away from the prompt. Look for more on Civitai, and your PC downloads them.</p></li>
+      <li><div class="hand"><img src="assets/ph-forge.webp" width="780" height="1804" loading="lazy" alt="Forge: memory in use, room left on the drive, stop and free memory, and every setting."></div>
+        <h3>Forge</h3><p>Start it, stop it and free its memory. Search all its settings, open its own pages, and see what takes up the room on your PC.</p></li>
     </ul>
   </section>
 
@@ -103,7 +103,7 @@
     <div class="row">
       <div class="row-text">
         <h2 class="h2 h2-row">Put the phone away.<br> Forge keeps going.</h2>
-        <p class="soft">The queue lives on the PC. Line up a few prompts, lock the phone, and find them finished when you look again.</p>
+        <p class="soft">The queue lives on the PC. Line up a few prompts and lock the phone. A notification tells you when they’re done, and it never shows the picture or the prompt.</p>
         <p class="soft">On the PC, a small window above the clock shows what your phone is making. One click hides the picture and keeps the progress, for when someone else can see the screen.</p>
       </div>
       <div class="row-media queue">
@@ -121,6 +121,25 @@
         <div class="hand"><img src="assets/ph-inigo.webp" width="780" height="1804" loading="lazy" alt="Make with Inigo Prompt on: the written scene sits under the prompt, with Character, Place and Clothes below."></div>
       </div>
     </div>
+    <div class="row">
+      <div class="row-text">
+        <h2 class="h2 h2-row">Make it bigger.<br> See what changed.</h2>
+        <p class="soft">Upscale a picture on the phone, then drag the line across it to see it before and after.</p>
+        <p class="soft">Try it on the owl. It’s a small sample picture, made four times larger with the <span class="whole">4x-AnimeSharp</span> upscaler.</p>
+      </div>
+      <div class="row-media bigger">
+        <div class="hand">
+          <div class="screen hand-screen">
+            <img src="assets/ph-compare.webp" width="780" height="1804" loading="lazy" alt="A finished upscale on the phone: a snowy owl on a branch, blurred before and sharp after, with a line between the two.">
+            <div class="compare" data-compare>
+              <div class="compare-before"><img src="assets/owl-small.webp" width="208" height="272" loading="lazy" alt=""></div>
+              <input type="range" min="0" max="100" step="any" value="50" aria-label="Before and after" hidden>
+              <div class="compare-line"><svg viewBox="0 0 256 256" aria-hidden="true"><path d="M213.660 181.660l-32 32a8 8 0 0 1-11.320-11.320L188.690 184H48a8 8 0 0 1 0-16h140.690l-18.350-18.340a8 8 0 0 1 11.320-11.320l32 32a8 8 0 0 1 0 11.320ZM74.340 117.660a8 8 0 0 0 11.320-11.320L67.310 88H208a8 8 0 0 0 0-16H67.310l18.350-18.340a8 8 0 0 0-11.320-11.320l-32 32a8 8 0 0 0 0 11.320Z"/></svg></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
   </section>
 
   <section id="pc" class="section wrap" aria-labelledby="pc-title">
@@ -135,7 +154,7 @@
     <dl class="more">
       <div><dt>Tuned to your card</dt><dd>It suggests launch options for your PC, makes a picture both ways, and keeps them only if they’re quicker.</dd></div>
       <div><dt>Your extensions come along</dt><dd>An extension you add to Forge gets a page on the PC and the phone. You can install new ones here too.</dd></div>
-      <div><dt>Models from Civitai</dt><dd>Search and download with your own key. Each file goes to the folder Forge expects.</dd></div>
+      <div><dt>Models from Civitai</dt><dd>Search on the PC or the phone, with your own key. Your PC puts each file in the folder Forge expects.</dd></div>
     </dl>
   </section>
 
@@ -155,8 +174,9 @@
       </div>
     </div>
     <div class="private">
-      <h3 class="h3">Only your phone gets in</h3>
-      <p>At home the phone talks to your PC over Wi-Fi. Away, it goes through your own private Tailscale network, which the PC app can set up. Nothing is opened to the internet, only paired phones are answered, and your keys stay on the PC.</p>
+      <h3 class="h3">Only you get in</h3>
+      <div class="copy"><p>At home the phone talks to your PC over Wi-Fi. Away, it goes through your own private Tailscale network, which the PC app can set up. Nothing is opened to the internet, only paired phones are answered, and your keys stay on the PC.</p>
+      <p>You can lock the phone app with your fingerprint, face or PIN. Once you leave it, your pictures stay out of the recent apps list.</p></div>
     </div>
   </section>
 
@@ -188,6 +208,7 @@
         <details name="faq"><summary>Does the PC have to be on?</summary><p>Yes, on and awake. The phone can start and stop Forge on it, but it can’t wake the PC from sleep.</p></details>
         <details name="faq"><summary>Is there an iPhone app?</summary><p>No, only Android.</p></details>
         <details name="faq"><summary>Is it free?</summary><p>Yes. No ads and nothing to buy. The source is on GitHub under the MIT license.</p></details>
+        <details name="faq"><summary>How will I know there’s a new version?</summary><p>Both apps tell you. Your PC asks GitHub for the newest version’s number, twice a day at most, and you can turn that off in About.</p></details>
       </div>
     </div>
   </section>

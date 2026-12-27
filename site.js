@@ -63,3 +63,9 @@
   });
   make('harbour');
 })();
+
+// The line across the upscaled picture.
+for (const box of document.querySelectorAll('[data-compare]')) {
+  const slide = box.querySelector('input'), move = () => box.style.setProperty('--at', slide.value);
+  slide.hidden = false; slide.addEventListener('input', move); move();
+}
