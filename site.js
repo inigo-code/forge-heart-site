@@ -23,7 +23,7 @@
   const step = (n) => {
     const left = Math.round(((STEPS - n) * EACH) / 1000);
     for (const e of show.querySelectorAll('.says b')) e.textContent = `Step ${n} of ${STEPS}`;
-    for (const e of show.querySelectorAll('.says span')) e.textContent = left > 1 ? `About ${left} seconds left` : 'Almost done';
+    for (const e of show.querySelectorAll('.says span')) e.textContent = left < 5 ? 'A few seconds left' : `About ${left} seconds left`;
     show.style.setProperty('--p', `${(n / STEPS) * 100}%`);
     if (n % 3 === 1 || n === STEPS) {
       const rest = 1 - n / STEPS;
