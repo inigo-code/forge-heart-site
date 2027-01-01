@@ -6,7 +6,7 @@
   <meta name="color-scheme" content="dark">
   <title>Forge Heart · Your own Forge Neo, from your phone</title>
   <meta name="description" content="Run the Forge Neo on your own PC from an Android phone, and from a proper window on the PC. Free and open source. Your prompts and pictures stay with you.">
-  <meta name="theme-color" content="#1c2833">
+  <meta name="theme-color" content="#0e151b">
   <link rel="canonical" href="https://inigo-code.github.io/forge-heart-site/">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://inigo-code.github.io/forge-heart-site/">
@@ -46,7 +46,7 @@
     </div>
 
     <div class="show" data-show>
-      <div class="pc" role="img" aria-label="Forge Heart on a PC: the prompt and settings on the left, and the picture it made on the right.">
+      <div class="pc" role="img" aria-label="Forge Heart on a PC: the prompt on the left, the picture it made beside it, and the settings along the foot.">
         <div class="pc-top"><img src="assets/forge-heart.png" width="16" height="16" alt="">Forge Heart<svg viewBox="0 0 92 10" aria-hidden="true"><path d="M0 5h10M41 .5h9v9h-9zM82 .5l9 9M91 .5l-9 9"/></svg></div>
         <div class="screen pc-screen">
           <img class="at" src="assets/harbour-pc-done.webp" width="2000" height="1281" alt="" fetchpriority="high">
@@ -54,7 +54,7 @@
             <img class="under" alt="">
             <div class="forms forms-pc"><img alt=""><canvas width="64" height="94"></canvas></div>
             <div class="forms forms-thumb"><img alt=""></div>
-            <div class="heat heat-pc"></div><div class="heat heat-thumb"></div>
+            <div class="edge edge-pc"><i></i></div><div class="heat heat-thumb"></div>
             <p class="says says-pc"><b></b><span></span></p>
           </div>
         </div>
@@ -65,8 +65,8 @@
           <div class="live" hidden>
             <img class="under" alt="">
             <div class="forms forms-ph"><img alt=""><canvas width="64" height="94"></canvas></div>
-            <div class="heat heat-ph"></div>
-            <p class="says says-ph"><b></b><span></span></p>
+            <div class="edge edge-ph"><i></i></div>
+            <div class="says says-ph"><b></b><small>of 20</small><p>Making your picture<span></span></p></div>
           </div>
         </div>
       </div>
@@ -90,9 +90,9 @@
     <ul class="four" tabindex="0" aria-label="The four pages of the phone app">
       <li><div class="hand"><img src="assets/ph-make.webp" width="780" height="1804" loading="lazy" alt="Make: a prompt with two LoRAs, each with its picture and strength, then size, steps and sampler, with Generate at the foot."></div>
         <h3>Make</h3><p>From words, from a picture, or upscale one. Paint the part to change with a finger, set how strong each LoRA is, and use Hires. fix, ControlNet and ADetailer.</p></li>
-      <li><div class="hand"><img src="assets/ph-pictures.webp" width="780" height="1804" loading="lazy" alt="Pictures: today’s pictures in a grid, with search and favourites."></div>
+      <li><div class="hand"><img src="assets/ph-pictures.webp" width="780" height="1804" loading="lazy" alt="Pictures: today’s newest picture large, with the others beside and below it, and search at the top."></div>
         <h3>Pictures</h3><p>Everything in Forge’s output folders. Search by prompt, keep favourites, and send a picture’s settings back to Make.</p></li>
-      <li><div class="hand"><img src="assets/ph-models.webp" width="780" height="1804" loading="lazy" alt="Models: LoRAs with their preview pictures. The two in the prompt have a gold edge."></div>
+      <li><div class="hand"><img src="assets/ph-models.webp" width="780" height="1804" loading="lazy" alt="Models: LoRAs as posters. The two in the prompt have a gold edge and show their strength."></div>
         <h3>Models</h3><p>LoRAs, checkpoints and embeddings, a touch away from the prompt. Look for more on Civitai, and your PC downloads them.</p></li>
       <li><div class="hand"><img src="assets/ph-forge.webp" width="780" height="1804" loading="lazy" alt="Forge: memory in use, room left on the drive, stop and free memory, and every setting."></div>
         <h3>Forge</h3><p>Start it, stop it and free its memory. Search all its settings, open its own pages, and see what takes up the room on your PC.</p></li>
@@ -107,8 +107,8 @@
         <p class="soft">On the PC, a small window above the clock shows what your phone is making. One click hides the picture and keeps the progress, for when someone else can see the screen.</p>
       </div>
       <div class="row-media queue">
-        <div class="hand"><img src="assets/ph-queue.webp" width="780" height="1804" loading="lazy" alt="The queue on the phone: step 13 of 20, with three prompts waiting."></div>
-        <img class="corner" src="assets/corner.webp" width="1152" height="408" loading="lazy" alt="The small window on the PC: step 13 of 20, a few seconds left, 3 waiting, with Open and Stop.">
+        <div class="hand"><img src="assets/ph-queue.webp" width="780" height="1804" loading="lazy" alt="The queue on the phone: step 14 of 20, with four prompts waiting."></div>
+        <img class="corner" src="assets/corner.webp" width="1152" height="408" loading="lazy" alt="The small window on the PC: step 14 of 20, a few seconds left, 4 waiting, with Open and Stop.">
       </div>
     </div>
     <div class="row">
@@ -145,16 +145,16 @@
   <section id="pc" class="section wrap" aria-labelledby="pc-title">
     <div class="head">
       <h2 id="pc-title" class="h2">And a proper window on the PC</h2>
-      <p>The same four pages with room to spread out. Change the steps on one screen and the other follows.</p>
+      <p>The same four pages with room to spread out, lit by the picture in front of you. Change the steps on one screen and the other follows.</p>
     </div>
     <div class="pc">
       <div class="pc-top"><img src="assets/forge-heart.png" width="16" height="16" alt="">Forge Heart<svg viewBox="0 0 92 10" aria-hidden="true"><path d="M0 5h10M41 .5h9v9h-9zM82 .5l9 9M91 .5l-9 9"/></svg></div>
       <img src="assets/pc-pictures.webp" width="2000" height="1281" loading="lazy" alt="Pictures on the PC: days on the left, the pictures in the middle, and the chosen picture’s prompt and settings on the right.">
     </div>
     <ul class="closer">
-      <li><img src="assets/pc-loras.webp" width="1080" height="966" loading="lazy" alt="A wall of LoRAs, each with its picture. Maple river has a gold edge and says it’s in the prompt at 0.8.">
+      <li><img src="assets/pc-loras.webp" width="1080" height="1014" loading="lazy" alt="A wall of LoRAs, each with its picture. Maple river has a gold edge and says it’s in use at 0.8.">
         <h3>Choose LoRAs by their pictures</h3><p>The ones in your prompt have a gold edge. Each shows its strength, with minus and plus to change it.</p></li>
-      <li><img src="assets/pc-find.webp" width="1080" height="966" loading="lazy" alt="Find: typing “la” lists pages, a model and Forge’s settings.">
+      <li><img src="assets/pc-find.webp" width="1080" height="1014" loading="lazy" alt="Find: typing “la” lists pages, a model and Forge’s settings.">
         <h3>Find anything with Ctrl K</h3><p>Type a few letters of a page, a model, a setting or a recent prompt, and go straight to it.</p></li>
     </ul>
     <dl class="more">
@@ -198,7 +198,7 @@
         <div class="notes">
           <p><strong>Windows may warn you</strong>The app isn’t code-signed, so SmartScreen can show “Windows protected your PC”. Choose More info, then Run anyway. Only do that for a file from this page.</p>
           <p><strong>Installing Forge needs an NVIDIA card</strong>For AMD, <a href="https://github.com/Haoming02/sd-webui-forge-classic/tree/neo#installation">Forge Neo’s own guide</a> shows the steps by hand.</p>
-          <p>Both are version 1.3.15. <a href="https://github.com/inigo-code/forge-heart/releases">See every release</a></p>
+          <p>Both are version 1.3.17. <a href="https://github.com/inigo-code/forge-heart/releases">See every release</a></p>
         </div>
       </div>
     </div>

@@ -22,7 +22,7 @@
   let run = 0;
   const step = (n) => {
     const left = Math.round(((STEPS - n) * EACH) / 1000);
-    for (const e of show.querySelectorAll('.says b')) e.textContent = `Step ${n} of ${STEPS}`;
+    for (const e of show.querySelectorAll('.says b')) e.textContent = n;
     for (const e of show.querySelectorAll('.says span')) e.textContent = left < 5 ? 'A few seconds left' : `About ${left} seconds left`;
     show.style.setProperty('--p', `${(n / STEPS) * 100}%`);
     if (n % 3 === 1 || n === STEPS) {
@@ -34,6 +34,8 @@
 
   async function make(scene) {
     const mine = ++run;
+    // The page takes its light from the picture, as the app does.
+    document.documentElement.dataset.scene = scene;
     for (const b of buttons) b.setAttribute('aria-pressed', String(b.dataset.scene === scene));
     const parts = ['-pc-mid', '-ph-mid', '-pc-done', '-ph-done', ''].map((p) => src(scene, p));
     await Promise.all(parts.map(load));
